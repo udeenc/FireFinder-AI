@@ -1,0 +1,13 @@
+# --- ABAIKAN DATA BESAR ---
+data/raw/
+data/processed/
+*.npy
+*.hdf
+*.nc4
+*.h5
+*.csv
+
+# --- ABAIKAN FILE SISTEM ---
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
